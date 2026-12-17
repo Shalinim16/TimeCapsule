@@ -1,0 +1,12 @@
+
+{
+  "name": "TimeCapsule - Future Self Messages",
+  "short_name": "TimeCapsule",
+  "description": "Write messages to your future self and unlock them in the future.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F0FF",
+  "theme_color": "#7656A8",
+  "orientation": "portrait"
+}

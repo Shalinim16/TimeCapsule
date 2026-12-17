@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#6558a5">
+
+    <title>TimeCapsule - Future Message Vault</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <header>
+        <h1>⏳ TimeCapsule</h1>
+        <p>A little message for your future self.</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Create Your Future Message ✨</h2>
+
+            <label for="message">Your message</label>
+            <textarea id="message"
+                placeholder="Write something for your future self..."></textarea>
+
+            <label for="date">Reveal date</label>
+            <input type="date" id="date">
+
+            <button onclick="saveMessage()">Seal My Message 🔒</button>
+        </section>
+
+        <section class="card">
+            <h2>My Time Capsules 📦</h2>
+            <div id="capsules"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made for your future self ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js");
+    });
+}
+</script>
+</body>
+</html>
